@@ -1,0 +1,10 @@
+*.env.example
+.changeset/
+.gitignore
+.prettierignore
+bun.lockb
+dist/
+global.d.ts
+mockServiceWorker.js
+pnpm-lock.yaml
+route-tree.ts

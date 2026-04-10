@@ -1,0 +1,14 @@
+{
+  "$schema": "https://www.schemastore.org/prettierrc.json",
+  "arrowParens": "always",
+  "jsxSingleQuote": false,
+  "printWidth": 100,
+  "proseWrap": "preserve",
+  "semi": false,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "tailwindFunctions": ["clsx", "tv", "cn"],
+  "trailingComma": "all",
+  "useTabs": false,
+  "importOrderTypeScriptVersion": "5.8.2"
+}
